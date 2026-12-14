@@ -1,0 +1,6 @@
+{
+  "name": "Pinecrest Plow",
+  "description": "A playable 3D isometric snow-plowing game set in a cozy mountain town with keyboard driving, drift combos, garage upgrades, and playful procedural sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
